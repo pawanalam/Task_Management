@@ -13,7 +13,7 @@ export default function Login() {
   let navigate = useNavigate();
 
   function handleSubmit(event) {
-    // event.preventDefault()
+    event.preventDefault()
 
     let LocalEmail = localStorage.getItem("email")
     let localPassword = localStorage.getItem("password")
