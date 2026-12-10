@@ -24,10 +24,6 @@ export default function Register() {
     <main className="register-page">
       <section className="register-card" aria-labelledby="register-title">
         <aside className="register-aside">
-          <Link className="register-brand" to="/" aria-label="NOVA home">
-            <span className="brand-mark" aria-hidden="true">P</span>
-            <span>PAWAN</span>
-          </Link>
 
           <div className="aside-copy">
             <span className="eyebrow">A brighter way to begin</span>

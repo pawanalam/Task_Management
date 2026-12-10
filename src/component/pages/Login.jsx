@@ -31,10 +31,7 @@ export default function Login() {
     <main className="login-page">
       <section className="login-card" aria-label="Log in to your account">
         <div className="login-welcome">
-          <div className="login-brand">
-            <span className="login-brand-mark" aria-hidden="true">P</span>
-            <span>Pawan</span>
-          </div>
+          
           <div className="login-welcome-copy">
             <span className="login-eyebrow">A little space for you</span>
             <h1>Good to see you again.</h1>
