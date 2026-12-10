@@ -38,7 +38,7 @@ export default function Header() {
         </NavLink>
         <NavLink
           className={({ isActive }) => isActive ? 'nav-link active' : 'nav-link'}
-          to="/notes"
+          to="/contactus"
         >
           Contact Us
         </NavLink>
