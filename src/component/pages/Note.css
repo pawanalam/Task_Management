@@ -1,0 +1,226 @@
+.notes-page {
+  min-height: calc(100vh - 144px);
+  padding: 48px 24px;
+  box-sizing: border-box;
+  background:
+    radial-gradient(circle at 8% 18%, rgba(255, 183, 108, 0.18), transparent 26%),
+    radial-gradient(circle at 92% 82%, rgba(116, 145, 255, 0.14), transparent 28%),
+    #f4f1eb;
+  color: #20212a;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.notes-shell {
+  width: min(900px, 100%);
+  margin: 0 auto;
+}
+
+.notes-heading {
+  margin-bottom: 28px;
+}
+
+.notes-eyebrow {
+  color: #9a6a45;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+}
+
+.notes-heading h1 {
+  margin: 10px 0 8px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(36px, 5vw, 52px);
+  letter-spacing: -0.04em;
+}
+
+.notes-heading p {
+  margin: 0;
+  color: #77746e;
+}
+
+.note-form {
+  display: grid;
+  gap: 10px;
+  padding: 24px;
+  border: 1px solid rgba(32, 33, 42, 0.08);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 16px 42px rgba(59, 55, 48, 0.08);
+}
+
+.note-form label {
+  color: #65635e;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.note-form label span {
+  color: #aaa69d;
+  font-weight: 500;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.note-form input,
+.note-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 14px;
+  border: 1px solid #ded9cf;
+  border-radius: 11px;
+  outline: none;
+  background: #fbfaf7;
+  color: #20212a;
+  font: inherit;
+}
+
+.note-form textarea {
+  min-height: 130px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.note-form input:focus,
+.note-form textarea:focus {
+  border-color: #a27451;
+  box-shadow: 0 0 0 4px rgba(162, 116, 81, 0.1);
+}
+
+.note-form button {
+  justify-self: end;
+  min-height: 46px;
+  margin-top: 6px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 10px;
+  background: #20212a;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 800;
+  transition: background 180ms ease, transform 180ms ease;
+}
+
+.note-form button:hover {
+  background: #4a4b58;
+  transform: translateY(-1px);
+}
+
+.note-form button span {
+  margin-left: 8px;
+}
+
+.saved-notes {
+  margin-top: 38px;
+}
+
+.saved-notes-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.saved-notes-heading h2 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 25px;
+}
+
+.saved-notes-heading > span {
+  display: grid;
+  min-width: 26px;
+  height: 26px;
+  padding: 0 6px;
+  place-items: center;
+  box-sizing: border-box;
+  border-radius: 999px;
+  background: #e9e2d7;
+  color: #73583f;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+  gap: 16px;
+}
+
+.note-card {
+  min-height: 150px;
+  padding: 20px;
+  box-sizing: border-box;
+  border: 1px solid rgba(32, 33, 42, 0.08);
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 12px 30px rgba(59, 55, 48, 0.07);
+}
+
+.note-card h3 {
+  min-width: 0;
+  margin: 0;
+  color: #20212a;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  overflow-wrap: anywhere;
+}
+
+.note-card-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.note-delete {
+  flex: 0 0 auto;
+  padding: 6px 9px;
+  border: 1px solid #f1c7c3;
+  border-radius: 8px;
+  background: #fff7f6;
+  color: #b42318;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.note-delete:hover {
+  background: #feeceb;
+}
+
+.note-card p {
+  margin: 0;
+  color: #65635e;
+  font-size: 14px;
+  line-height: 1.65;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.notes-empty {
+  margin: 0;
+  padding: 24px;
+  border: 1px dashed #d2cabe;
+  border-radius: 14px;
+  color: #77746e;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .notes-page {
+    padding: 32px 16px;
+  }
+
+  .note-form {
+    padding: 18px;
+  }
+
+  .note-form button {
+    width: 100%;
+  }
+}

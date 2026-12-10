@@ -1,0 +1,110 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 72px;
+  padding: 0 32px;
+  box-sizing: border-box;
+  border-bottom: 1px solid rgba(32, 33, 42, 0.08);
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 8px 28px rgba(59, 55, 48, 0.07);
+  backdrop-filter: blur(14px);
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.navbar-brand,
+.nav-link {
+  color: #20212a;
+  text-decoration: none;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.navbar-logo {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border-radius: 50%;
+  background: #20212a;
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: 22px;
+  letter-spacing: 0;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-link {
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: background 180ms ease, color 180ms ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background: #f1ede5;
+  color: #8a5b38;
+}
+
+.logout-button {
+  min-height: 42px;
+  margin-left: 8px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 10px;
+  background: #20212a;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 800;
+  transition: background 180ms ease, transform 180ms ease;
+}
+
+.logout-button:hover {
+  background: #4a4b58;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    min-height: 64px;
+    padding: 0 14px;
+  }
+
+  .navbar-brand > span:last-child {
+    display: none;
+  }
+
+  .navbar-links {
+    gap: 2px;
+  }
+
+  .nav-link {
+    padding: 8px;
+    font-size: 12px;
+  }
+
+  .logout-button {
+    min-height: 38px;
+    margin-left: 2px;
+    padding: 0 10px;
+    font-size: 12px;
+  }
+}

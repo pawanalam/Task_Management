@@ -1,0 +1,140 @@
+/* Main Container */
+.container {
+    width: 90%;
+    max-width: 750px;
+    margin: 60px auto;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    font-family: Arial, sans-serif;
+}
+
+/* Heading */
+.container h1 {
+    text-align: center;
+    color: #252b42;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+/* Textarea */
+.container textarea {
+    width: 100%;
+    height: 180px;
+    padding: 16px;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    outline: none;
+    resize: vertical;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.container textarea:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 8px rgba(99, 102, 241, 0.2);
+}
+
+.container textarea::placeholder {
+    color: #94a3b8;
+}
+
+/* Submit Button */
+.container>button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    background: #6366f1;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.container>button:hover {
+    background: #4f46e5;
+    transform: translateY(-2px);
+}
+
+/* Task List */
+.taskList {
+    margin-top: 35px;
+}
+
+.taskList h2 {
+    color: #252b42;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+/* Individual Task Card */
+.task {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 8px;
+    padding: 16px;
+    margin-bottom: 12px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.task:hover {
+    background: #f1f5f9;
+    transform: translateX(4px);
+}
+
+/* Task Text */
+.task span {
+    color: #334155;
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+    margin-right: auto;
+}
+
+/* Delete Button */
+.task button {
+    padding: 9px 16px;
+    background: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+    flex-shrink: 0;
+}
+
+.task button:hover {
+    background: #dc2626;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .container {
+        width: 88%;
+        margin: 25px auto;
+        padding: 20px;
+    }
+
+    .container h1 {
+        font-size: 25px;
+    }
+
+    .task {
+        align-items: flex-start;
+    }
+
+    .task button {
+        padding: 8px 12px;
+    }
+}
