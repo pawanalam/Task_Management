@@ -9,9 +9,9 @@ export default function Home() {
 
   let selctedBtn = (index) => {
     if (index == "0"){
-      naviagte("/text");
-    }else if(index == "1"){
       naviagte("/daily");
+    }else if(index == "1"){
+      naviagte("/text");
     }else if(index == "2"){
       naviagte("/notes");
     }else{

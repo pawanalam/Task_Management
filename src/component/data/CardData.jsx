@@ -1,11 +1,11 @@
 const CardData = [
   {
-    id: 2,
+    id: 1,
     task: 'Add daily task',
     details: 'Build the daily task',
   },
   {
-    id: 1,
+    id: 2,
     task: 'Text Converter',
     details: 'Make the changes in text using buttons and also change font',
   },
